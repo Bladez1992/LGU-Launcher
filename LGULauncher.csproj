@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>LGULauncher</AssemblyName>
+    <RootNamespace>LGULauncher</RootNamespace>
+    <Product>LGU Launcher</Product>
+    <AssemblyTitle>LGU Launcher</AssemblyTitle>
+    <ApplicationIcon>Assets\lgu_logo.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.*" />
+    <Resource Include="Assets\lgu_logo.ico" />
+    <Resource Include="Assets\lgu_logo.png" />
+    <Resource Include="Assets\lgu_background.png" />
+    <!-- Per-game config files ship next to LGULauncher.exe -->
+    <None Update="GameConfigs\**" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

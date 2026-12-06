@@ -1,0 +1,7 @@
+E:\Users\Mark\Desktop\GameLibrary\LGULauncher\bin\Release\net8.0-windows\win-x64\publish\LGULauncher.pdb
+E:\Users\Mark\Desktop\GameLibrary\LGULauncher\bin\Release\net8.0-windows\win-x64\publish\GameConfigs\README.txt
+E:\Users\Mark\Desktop\GameLibrary\LGULauncher\bin\Release\net8.0-windows\win-x64\publish\GameConfigs\_example.json
+E:\Users\Mark\Desktop\GameLibrary\LGULauncher\bin\Release\net8.0-windows\win-x64\publish\Microsoft.Web.WebView2.Core.xml
+E:\Users\Mark\Desktop\GameLibrary\LGULauncher\bin\Release\net8.0-windows\win-x64\publish\Microsoft.Web.WebView2.WinForms.xml
+E:\Users\Mark\Desktop\GameLibrary\LGULauncher\bin\Release\net8.0-windows\win-x64\publish\Microsoft.Web.WebView2.Wpf.xml
+E:\Users\Mark\Desktop\GameLibrary\LGULauncher\bin\Release\net8.0-windows\win-x64\publish\LGULauncher.exe

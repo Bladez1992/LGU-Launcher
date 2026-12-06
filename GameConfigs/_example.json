@@ -1,0 +1,12 @@
+{
+  "zip": "Example Game.zip",
+  "displayName": "Example Game",
+  "installer": "Setup\\setup.exe",
+  "installedExe": [
+    "%ProgramFiles(x86)%\\Example Game\\ExampleGame.exe",
+    "%ProgramFiles%\\Example Game\\ExampleGame.exe",
+    "C:\\Games\\Example Game\\ExampleGame.exe"
+  ],
+  "arguments": "",
+  "shortcutName": "Example Game"
+}
