@@ -22,4 +22,3 @@ Output: bin\Release\net8.0-windows\win-x64\publish\
 4. You're asked whether to keep or delete the installer files.
 
 User data lives in %LocalAppData%\LGU Launcher.
-(The old "GameLibrary" folder from the previous version can be deleted.)
